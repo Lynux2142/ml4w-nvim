@@ -19,6 +19,7 @@ Plug 'ap/vim-css-color'
 Plug 'wagnerf42/vim-clippy'
 Plug 'ycm-core/YouCompleteMe'
 Plug 'github/copilot.vim'
+Plug 'rust-lang/rust.vim'
 call plug#end()
 
 set path+=**
